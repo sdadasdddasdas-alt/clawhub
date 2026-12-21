@@ -338,7 +338,7 @@ if ili0Ii00jijj then jIjILo0LLj1j[I0iLOiLO001L+3]=jIjILo0LLj1j[I0iLOiLO001L]; Ll
 elseif ji1oLjojiOll==44 then
 jIjILo0LLj1j[I0iLOiLO001L]=(jIjILo0LLj1j[iiI1l0]>jIjILo0LLj1j[jIjllIO])
 elseif ji1oLjojiOll==19 then
-local IO0oL0ijj,I1jlL0=jIjILo0LLj1j[iiI1l0],jIjILo0LLj1j[jIjllIO];jIjILo0LLj1j[I0iLOiLO001L]=IO0o   L0ijj+I1jlL0
+local IO0oL0ijj,I1jlL0=jIjILo0LLj1j[iiI1l0],jIjILo0LLj1j[jIjllIO];jIjILo0LLj1j[I0iLOiLO001L]=IO0oL0ijj+I1jlL0
 elseif ji1oLjojiOll==15 then
 LlOLOoLIL=iiI1l0+1
 elseif ji1oLjojiOll==16 then
